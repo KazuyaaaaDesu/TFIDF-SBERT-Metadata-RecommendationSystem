@@ -113,6 +113,9 @@ def _ensure_columns() -> None:
 # unless a default is explicitly specified.
 
 _ADDED_COLUMNS = {
+    "papers": [
+        ("application_domain", "VARCHAR(100)"),
+    ],
     "battle_runs": [
         # Research run identity
         ("run_label", "VARCHAR(200)"),
